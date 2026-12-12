@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Presently by Santa</title>
+  <meta name="description" content="Presently by Santa: delivered when you're ready. Choose the day and time Santa delivers your presents.">
+  <meta name="theme-color" content="#a4161a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div class="lights" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <!-- Press and hold ~1.5s (or Alt+Shift+S) opens the hidden parent gate. -->
+    <div id="logo" class="logo"><span class="logo-emoji" aria-hidden="true">🎅</span><span class="logo-text">Presently <em>by Santa</em></span></div>
+  </header>
+
+  <main id="app" aria-live="polite"></main>
+
+  <footer class="footer">Presently by Santa · Elf Logistics Division ❄️</footer>
+
+  <div id="modal-root"></div>
+
+  <noscript><p class="noscript">Santa's scheduler needs JavaScript to run. Please turn it on and refresh! 🎄</p></noscript>
+  <script src="app.js"></script>
+</body>
+</html>
